@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Warrior-CatsOS — Official Site</title>
+<style>
+:root{
+  --accent:#d1c04b;
+  --bg1:#0b0f0a;
+  --bg2:#1a2319;
+  --text:#e8e8de;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+body{
+  font-family:"Segoe UI",Roboto,Arial,sans-serif;
+  background:linear-gradient(180deg,var(--bg1) 0%,var(--bg2) 100%);
+  color:var(--text);
+  overflow-x:hidden;
+}
+header{
+  text-align:center;
+  padding:40px 10px 20px;
+  background:rgba(0,0,0,0.5);
+  box-shadow:0 4px 20px rgba(0,0,0,0.6);
+  position:relative;
+  z-index:5;
+}
+h1{
+  color:var(--accent);
+  font-size:36px;
+  letter-spacing:1px;
+}
+header p{
+  margin-top:8px;
+  color:#aaa;
+  font-size:15px;
+}
+nav{margin-top:14px;}
+nav a{
+  color:var(--accent);
+  text-decoration:none;
+  margin:0 12px;
+  font-weight:600;
+  font-size:14px;
+}
+nav a:hover{text-decoration:underline;}
+main{
+  max-width:900px;
+  margin:60px auto;
+  padding:40px 20px;
+  background:rgba(0,0,0,0.45);
+  border-radius:16px;
+  box-shadow:0 8px 25px rgba(0,0,0,0.6);
+  position:relative;
+  z-index:5;
+  backdrop-filter:blur(6px);
+}
+h2{
+  color:var(--accent);
+  text-align:center;
+  margin-bottom:10px;
+}
+p,ul{
+  line-height:1.7;
+  font-size:15px;
+  color:#d8d8cc;
+}
+ul{padding-left:20px;}
+.btn{
+  display:inline-block;
+  background:var(--accent);
+  color:#0b0f0b;
+  font-weight:700;
+  padding:10px 22px;
+  border-radius:8px;
+  text-decoration:none;
+  margin-top:15px;
+  transition:background 0.3s;
+}
+.btn:hover{background:#e8db66;}
+footer{
+  background:rgba(0,0,0,0.7);
+  text-align:center;
+  padding:25px;
+  font-size:13px;
+  color:#999;
+}
+
+/* fade animation */
+.fadein{opacity:0;transform:translateY(20px);transition:all 1s ease;}
+.fadein.visible{opacity:1;transform:none;}
+</style>
+</head>
+<body>
+
+<header>
+  <h1>Warrior-CatsOS</h1>
+  <p>A Mint-based Linux built for freedom, simplicity, and focus.</p>
+  <nav>
+    <a href="#about">About</a>
+    <a href="#features">Features</a>
+    <a href="#philosophy">Philosophy</a>
+    <a href="#download">Download</a>
+  </nav>
+</header>
+
+<main>
+  <section id="about" class="fadein">
+    <h2>About</h2>
+    <p>
+      Warrior-CatsOS is a Linux Mint–based distribution inspired by the calm strength of the forest.
+      Designed for developers, artists, and explorers, it combines performance, beauty, and simplicity.
+      It’s lightweight yet powerful — your digital territory of freedom.
+    </p>
+  </section>
+
+  <section id="features" class="fadein">
+    <h2>Features</h2>
+    <ul>
+      <li>Full Linux Mint Cinnamon base for reliability and updates.</li>
+      <li>Custom WarriorShell terminal — minimal and themed.</li>
+      <li>Elegant UI with forest-inspired colors and rounded panels.</li>
+      <li>Privacy-first setup with zero telemetry and preconfigured firewall.</li>
+      <li>Clan-based layouts for personalized workflows (Developer, Creator, Explorer).</li>
+    </ul>
+  </section>
+
+  <section id="philosophy" class="fadein">
+    <h2>Philosophy</h2>
+    <p>
+      Warrior-CatsOS follows one code: freedom and honor.  
+      The system serves its user — not the other way around.  
+      Its environment is quiet, fast, and open, so you can build without noise.
+    </p>
+    <blockquote style="font-style:italic;color:#b9af69;text-align:center;margin:20px 0;">
+      “Every coder walks their own path through the forest of open source.”
+    </blockquote>
+  </section>
+
+  <section id="download" class="fadein" style="text-align:center">
+    <h2>Download</h2>
+    <p>Warrior-CatsOS 1.0 ISO (Linux Mint 21.3 Cinnamon Base)</p>
+    <a href="#" class="btn">Download ISO — Coming Soon</a>
+  </section>
+</main>
+
+<footer>
+  © 2025 Warrior-CatsOS Project — Simple. Stable. Free.
+</footer>
+
+<script>
+const els=document.querySelectorAll('.fadein');
+function onScroll(){
+  const h=window.innerHeight;
+  els.forEach(e=>{
+    if(e.getBoundingClientRect().top<h-100)e.classList.add('visible');
+  });
+}
+window.addEventListener('scroll',onScroll);
+onScroll();
+</script>
+</body>
+</html>
